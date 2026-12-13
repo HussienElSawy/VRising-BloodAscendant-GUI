@@ -1,8 +1,8 @@
-# Blood Ascendant Client
+# VRising-BloodAscendant-GUI
 
 Client-side V Rising mod, version **0.2.46**. This repository is public; the
 authoritative server implementation is maintained separately in the private
-[BloodAscendant.Server](https://github.com/HussienElSawy/BloodAscendant.Server)
+[VRising-BloodAscendant](https://github.com/HussienElSawy/VRising-BloodAscendant)
 repository.
 
 ## Features
