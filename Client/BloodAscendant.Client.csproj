@@ -1,0 +1,36 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AssemblyName>BloodAscendant.Client</AssemblyName>
+    <Version>0.2.46</Version>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <RestoreSources>https://api.nuget.org/v3/index.json;https://nuget.bepinex.dev/v3/index.json</RestoreSources>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Tests\**\*.cs;InteropCheck\**\*.cs" />
+    <Compile Include="..\Shared\CollectionProtocol.cs" Link="CollectionProtocol.cs" />
+    <Compile Include="..\Shared\CharacterStatsProtocol.cs" Link="CharacterStatsProtocol.cs" />
+    <Compile Include="..\Shared\ShardBossProtocol.cs" Link="ShardBossProtocol.cs" />
+    <Compile Include="..\Shared\FamiliarProgressProtocol.cs" Link="FamiliarProgressProtocol.cs" />
+    <Compile Include="..\Shared\CollectionAssembler.cs" Link="CollectionAssembler.cs" />
+    <Compile Include="..\Shared\BoardProtocol.cs" Link="BoardProtocol.cs" />
+    <Compile Include="..\Shared\BoardSkillCatalog.cs" Link="BoardSkillCatalog.cs" />
+    <Compile Include="..\Shared\BoardAssembler.cs" Link="BoardAssembler.cs" />
+    <Compile Include="..\Shared\SigilProtocol.cs" Link="SigilProtocol.cs" />
+    <Compile Include="..\Shared\SigilAssembler.cs" Link="SigilAssembler.cs" />
+    <Compile Include="..\Shared\CredentialHandshakeProtocol.cs" Link="CredentialHandshakeProtocol.cs" />
+    <Compile Include="..\Shared\TeleportProtocol.cs" Link="TeleportProtocol.cs" />
+  </ItemGroup>
+  <!-- Pass -p:VRisingBepInEx=<game>\BepInEx to compile against the installed generated interop instead of the
+       reference package, so API signatures must exist in that interop. Run InteropCheck for runtime type loading. -->
+  <ItemGroup Condition="'$(VRisingBepInEx)' == ''">
+    <PackageReference Include="BepInEx.Unity.IL2CPP" Version="6.0.0-be.733" />
+    <PackageReference Include="VampireReferenceAssemblies" Version="1.1.11-r96495-b8" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(VRisingBepInEx)' != ''">
+    <Reference Include="$(VRisingBepInEx)\interop\*.dll" Private="false" />
+    <Reference Include="$(VRisingBepInEx)\core\*.dll" Exclude="$(VRisingBepInEx)\core\dobby.dll" Private="false" />
+  </ItemGroup>
+</Project>

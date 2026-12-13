@@ -1,0 +1,53 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net6.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\Shared\TeleportProtocol.cs" Link="TeleportProtocol.cs" />
+    <Compile Include="..\UI\TeleportSync.cs" Link="TeleportSync.cs" />
+    <Compile Include="..\UI\TeleportHudLayout.cs" Link="TeleportHudLayout.cs" />
+    <Compile Include="..\Visuals\BloodMoonTint.cs" Link="BloodMoonTint.cs" />
+    <Compile Include="..\Visuals\BloodMoonTintRules.cs" Link="BloodMoonTintRules.cs" />
+    <Compile Include="..\UI\CollectionBrowse.cs" Link="CollectionBrowse.cs" />
+    <Compile Include="..\UI\HudProgressDisplay.cs" Link="HudProgressDisplay.cs" />
+    <Compile Include="..\UI\VbloodPowerState.cs" Link="VbloodPowerState.cs" />
+    <Compile Include="..\UI\ShardBossMenuState.cs" Link="ShardBossMenuState.cs" />
+    <Compile Include="..\..\Shared\ShardBossProtocol.cs" Link="ShardBossProtocol.cs" />
+    <Compile Include="..\UI\HeaderArtworkBounds.cs" Link="HeaderArtworkBounds.cs" />
+    <Compile Include="..\UI\FamiliarCollectionEntry.cs" Link="FamiliarCollectionEntry.cs" />
+    <Compile Include="..\UI\SigilEquipChoice.cs" Link="SigilEquipChoice.cs" />
+    <Compile Include="..\UI\CollectionSync.cs" Link="CollectionSync.cs" />
+    <Compile Include="..\UI\BoardSync.cs" Link="BoardSync.cs" />
+    <Compile Include="..\UI\BoardInspection.cs" Link="BoardInspection.cs" />
+    <Compile Include="..\UI\BoardMapAssembler.cs" Link="BoardMapAssembler.cs" />
+    <Compile Include="..\UI\BoardMapLayout.cs" Link="BoardMapLayout.cs" />
+    <Compile Include="..\UI\BoardStatsDisplay.cs" Link="BoardStatsDisplay.cs" />
+    <Compile Include="..\UI\CharacterStatsDisplay.cs" Link="CharacterStatsDisplay.cs" />
+    <Compile Include="..\UI\MenuNavigation.cs" Link="MenuNavigation.cs" />
+    <Compile Include="..\UI\MinimapSymbolShape.cs" Link="MinimapSymbolShape.cs" />
+    <Compile Include="..\UI\SymbolGeometry.cs" Link="SymbolGeometry.cs" />
+    <Compile Include="..\UI\BoardSkillIconShape.cs" Link="BoardSkillIconShape.cs" />
+    <Compile Include="..\UI\BoardSkillUiState.cs" Link="BoardSkillUiState.cs" />
+    <Compile Include="..\..\Shared\BoardSkillCatalog.cs" Link="BoardSkillCatalog.cs" />
+    <Compile Include="..\UI\LifecycleDiagnostics.cs" Link="LifecycleDiagnostics.cs" />
+    <Compile Include="..\UI\InterfaceHostState.cs" Link="InterfaceHostState.cs" />
+    <Compile Include="..\UI\FamiliarReceipts.cs" Link="FamiliarReceipts.cs" />
+    <Compile Include="..\UI\FamiliarAvailability.cs" Link="FamiliarAvailability.cs" />
+    <Compile Include="..\UI\PortraitLoading.cs" Link="PortraitLoading.cs" />
+    <Compile Include="..\UI\CredentialRetryPolicy.cs" Link="CredentialRetryPolicy.cs" />
+    <Compile Include="..\UI\PeriodicRefresh.cs" Link="PeriodicRefresh.cs" />
+    <Compile Include="..\UI\SigilSync.cs" Link="SigilSync.cs" />
+    <Compile Include="..\..\Shared\CollectionProtocol.cs" Link="CollectionProtocol.cs" />
+    <Compile Include="..\..\Shared\CharacterStatsProtocol.cs" Link="CharacterStatsProtocol.cs" />
+    <Compile Include="..\..\Shared\FamiliarProgressProtocol.cs" Link="FamiliarProgressProtocol.cs" />
+    <Compile Include="..\..\Shared\CollectionAssembler.cs" Link="CollectionAssembler.cs" />
+    <Compile Include="..\..\Shared\BoardProtocol.cs" Link="BoardProtocol.cs" />
+    <Compile Include="..\..\Shared\BoardAssembler.cs" Link="BoardAssembler.cs" />
+    <Compile Include="..\..\Shared\SigilProtocol.cs" Link="SigilProtocol.cs" />
+    <Compile Include="..\..\Shared\SigilAssembler.cs" Link="SigilAssembler.cs" />
+  </ItemGroup>
+</Project>
